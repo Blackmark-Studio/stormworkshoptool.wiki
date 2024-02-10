@@ -8,6 +8,14 @@ This wiki page will help modmakers through the process of uploading their mod on
 
 ## Table of Contents
 
+- [Structure](#structure)
+- [Conflicts](#conflicts)
+- [Creation](#creation)
+- [Editing](#editing)
+- [Testing](#testing)
+- [Debugging](#debugging)
+- [More](#more)
+
 ## Structure
 
 A mod is a directory whose contents are overlaid over the game's folder.
