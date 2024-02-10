@@ -59,4 +59,43 @@ The Item Editor is very simple to use.
 
 You need to fill the following fields:
 
-TODO
+| Field           | Description                                                                                                                 |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------|
+| Title           | The title of the item, must be less than 120 characters.                                                                    |
+| Visibility      | Who will see this item? It is recommended to submit as "Private" first, and then edit your item on the website.             |
+| Contents folder | Your mod overlay folder. Must not be empty.                                                                                 |
+| Preview image   | Must be less than 1 Megabyte. Will be saved as JPEG if saving as PNG exceeds this size. Preferrably of square aspect ratio. |
+| Description     | Description of your item. Currently bugged, investigating. Please edit on the website for now.                              |
+| Changelog       | What's changed in the new version? For your initial submission you can just specify "first version".                        |
+
+After you are completely sure that all fields are absolutely correct, you can press the "Publish" button which will commit your changes to Steam. This process takes awhile, you must not close the tool while this happens. Your item list will be automatically refreshed when the process is completed.
+
+There is also a quick website link to your item so you can edit it more thoroughly on the Workshop website. 
+
+If there will be an error, an EResult code will be shown so you can investigate the issue.
+
+## Testing
+
+If you want to test your mod as if it were a Workshop item without uploading it on to Workshop, you can do so easily!
+
+Place your mod folder into the game's folder, name it something simple e.g. `overlay_supercoolmegamod`
+
+Then create (or edit) a file named `overlays.txt` in the game's folder, each line must be a folder name, empty lines are ignored.
+
+If you did everything correctly, your `overlay_supercoolmegamod` folder will be loaded like a Workshop item (though with a fake id), keep in mind that all conflict resolution rules also apply to local overlay items, so you must unsubscribe from the "release" version of your mod before running the game.
+
+## Debugging
+
+The overlay backend has extensive logging in `system.log`, allowing you to debug various errors with the Workshop:
+
+| Error                                                                            | Cause                                                                                                                         |
+|----------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| `[SteamApiOverlayItems]: ugc interface is nullptr`                               | Storm was unable to obtain an instance of the SteamUGC interface. There's a critical error with steam_api.                    |
+| `[SteamApiOverlayItems]: ^ ignoring this item ^`                                 | Item is either not installed or needs an update, hence it will be ignored by the game. Resolve this within your Steam client. |
+| `[SteamApiOverlayItems]: ^ failed to get install info for that item ^`           | Failed to obtain the installation path of the item. Resolve this within your Steam client.                                    |
+| `[ApplyOverlayFolders] Conflict ID1\|ID2 in PATH`                                | There is a conflict between item ID1 and item ID2, they both contain a file PATH. Resolve this yourself.                      |
+| `[ApplyOverlayFolders] Item ID is blacklisted because of a conflict (see above)` | Item with id ID is blacklisted because of a conflict. See messages above and resolve the conflict yourself.                   |
+
+## More
+
+More information is available on the [Steam Workshop technical documentation](https://partner.steamgames.com/doc/features/workshop/implementation?l=english).
