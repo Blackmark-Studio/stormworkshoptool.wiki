@@ -50,7 +50,7 @@
 
 ![image](https://github.com/nkrapivin/stormworkshoptool/assets/33228822/80bcae62-24c8-47c4-a1df-2cee3271c752)
 
-Скачать здесь: [Ссылка](https://github.com/nkrapivin/stormworkshoptool/releases/latest
+Скачать здесь: [Ссылка](https://github.com/nkrapivin/stormworkshoptool/releases/latest)
 
 Вам нужен zip файл который **НЕ** Source code!
 
