@@ -20,13 +20,13 @@ This wiki page will help modmakers through the process of uploading their mod on
 
 A mod is a directory whose contents are overlaid over the game's folder.
 
-Suppose you have a file `resources\videos\blackmark.wmv`, if the game sees that file in your mod it'll load that file instead of the game's file.
+Suppose you have a file `resources\videos\blackmark.webm`, if the game sees that file in your mod it'll load that file instead of the game's file.
 
-Textures: Storm prioritizes `.tx` textures over raw `.tga` ones, so if you want to replace a texture, please use the `.tx` variant. If you're adding a new one then this doesn't matter.
+Textures: Storm prioritizes `.tx` textures over raw `.tga` ones, so if you want to replace a texture, please use the `.tx` variant. If you're adding a new one then this doesn't matter. (tga textures don't support cubemaps)
 
-Videos: Currently you should convert your videos into `.wmv` and name them the exact same way as the originals. You can use Kdenlive to create WMV videos.
+Videos: Since 1.1.0 videos are authored in the WebM format, libvlc is used to render them. Please do not use the old wmv format.
 
-Audio: Same thing, format is `.mp3`, rendered with FMOD API.
+Audio: Format is mp3 for music, wav for SFX, rendered with FMOD API.
 
 Scripts: Currently the scripts are proprietary, you can't add new ones. You can replace the existing ones, though. If this is something you absolutely need for your mod, please reach out to us privately.
 
