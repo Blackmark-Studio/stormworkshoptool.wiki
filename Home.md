@@ -28,7 +28,7 @@ Videos: Since 1.1.0 videos are authored in the WebM format, libvlc is used to re
 
 Audio: Format is mp3 for music, wav for SFX, rendered with FMOD API.
 
-Scripts: Currently the scripts are proprietary, you can't add new ones. You can replace the existing ones, though. If this is something you absolutely need for your mod, please reach out to us privately.
+Scripts: ~~Currently the scripts are proprietary, you can't add new ones. You can replace the existing ones, though. If this is something you absolutely need for your mod, please reach out to us privately.~~ Please check the `Program` folder for new versions.
 
 Mods **can not** replace the following types of files:
 
