@@ -6,6 +6,10 @@ To ease with the modding process, this game has an integrated Steam Workshop sup
 
 This wiki page will help modmakers through the process of uploading their mod onto Workshop, if something is unclear, please, reach out to us and we'll try our best to help you!
 
+Please keep in mind that all Caribbean Legend's source code, assets, and by extension your modifications are governed by the [Storm Engine License Agreement](https://github.com/Blackmark-Studio/Caribbean-Legend/blob/main/LICENSE.md).
+
+If you've published a mod before this license agreement was publicly available, **it is applied retroactively**.
+
 ## Table of Contents
 
 - [Structure](#structure)
